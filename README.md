@@ -1,4 +1,4 @@
-# SalzburgerBronzeFragment
+# SalzburgerBronzeScheibe
 Website to host my master's thesis
 
 
